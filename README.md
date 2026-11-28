@@ -26,13 +26,13 @@ For the shortest official path from hardware to first controlled flight, see:
 
 ## Release v1.0
 
-The published v1.0 release contains the validated fabrication outputs for **ESPFlight Hardware Reference v1.0**:
+The published v1.0 release lists three attached fabrication assets for **ESPFlight Hardware Reference v1.0**:
 
 - Gerber fabrication package
 - Bill of Materials (BOM)
 - Pick-and-Place file
-- Assembly notes
-- Release notes and checksums
+
+Assembly notes, release notes and `CHECKSUMS.sha256` are included in the tagged repository source, rather than listed as separate release attachments.
 
 The editable hardware design is available in two forms on the current project baseline:
 
@@ -110,6 +110,8 @@ A custom board does not need to look identical to the ESPFlight Hardware Referen
 
 Compatibility depends on factors such as the ESP microcontroller or module, sensor support, electrical connections, motor outputs, pin assignments, power architecture, firmware configuration, and communication requirements.
 
+The official v1.0 firmware target is ESP8266 / LOLIN(WEMOS) D1 R2 & mini. Other ESP targets and custom boards require separate integration and validation. ESPFlight Protocol (EFP) connects compatible firmware and the companion application; hardware compatibility alone does not establish application interoperability.
+
 Hardware changes may require corresponding firmware configuration or code changes.
 
 ## Independent Hardware and Products
@@ -135,7 +137,7 @@ Before applying power or attempting flight:
 - verify IMU orientation and control directions;
 - verify ARM / DISARM behavior;
 - verify communication failsafe behavior;
-- perform initial testing without propellers where appropriate;
+- complete initial bench validation without propellers before attempting flight;
 - keep people, animals, and property clear during testing.
 
 You are responsible for validating hardware that you build, modify, or operate. Follow applicable safety requirements and local regulations.
