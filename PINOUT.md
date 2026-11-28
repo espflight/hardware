@@ -51,7 +51,7 @@ This file documents firmware-facing signal pins. It does not replace the schemat
 Before power-up:
 
 1. Review the public EasyEDA schematic and PCB.
-2. Read `docs/ASSEMBLY_NOTES.md`.
+2. Read [`docs/ASSEMBLY_NOTES.md`](docs/ASSEMBLY_NOTES.md).
 3. Verify supply voltage and polarity.
 4. Check for shorts.
 5. Validate motor and sensor connections.
@@ -63,6 +63,6 @@ This mapping applies to:
 
 - ESPFlight Firmware v1.0.0
 - ESPFlight Hardware Reference v1.0
-- ESPFlight Protocol 2
+- ESPFlight Protocol (EFP)
 
 Independent or later hardware revisions must publish their own explicit mapping when it differs from this baseline.

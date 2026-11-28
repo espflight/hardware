@@ -29,8 +29,8 @@ The final v1.0 release includes, among other components:
 ## Before power-up
 
 1. Check for shorts between supply and ground.
-2. Verify battery polarity.
+2. Verify supply voltage and battery polarity against the reference design.
 3. Verify module orientation and header alignment.
 4. Inspect all solder joints.
 5. Verify motor wiring and polarity.
-6. Perform initial firmware validation without propellers.
+6. Keep propellers removed for initial firmware and bench validation. Complete all applicable preflight checks before attempting flight.

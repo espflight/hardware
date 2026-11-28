@@ -64,7 +64,7 @@ For future official releases:
 - use a verified signed release tag when the maintainer signing setup is available;
 - publish SHA-256 checksums for fabrication archives and other release assets;
 - keep published tags immutable;
-- record compatibility with the corresponding Firmware, Application, and Protocol versions.
+- record compatibility with the corresponding firmware and application releases and the internal ESPFlight Protocol (EFP) compatibility value; keep numeric compatibility values separate from the public protocol name.
 
 ## v1.0 license correction strategy
 

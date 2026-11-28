@@ -1,4 +1,4 @@
-ESPFlight Hardware Reference v1.0 is an open hardware reference design for learning, building, experimenting with, and developing ESP-based drones.
+ESPFlight Hardware Reference v1.0 is an open hardware reference design for learning, building, and developing drones based on ESP microcontrollers.
 
 The project provides a practical starting point that can be studied, built, modified, and adapted for independent projects and compatible hardware designs.
 
@@ -17,6 +17,9 @@ The OSHWLab project is provided as an online viewing/editing mirror. OSHWLab may
 
 Firmware:
 https://github.com/espflight/firmware
+
+Build and compatibility guidance:
+https://github.com/espflight/docs/blob/main/BUILD_V1.0.md
 
 Website:
 https://espflight.com
